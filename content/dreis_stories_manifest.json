@@ -811,8 +811,8 @@
     {
       "file": "102.jpg",
       "type": "image",
-      "used": true,
-      "used_at": "2026-12-07T03:22:35",
+      "used": false,
+      "used_at": null,
       "added_at": "2026-10-20T03:33:40.204Z",
       "folder": "SETEMBRO",
       "drive_folder_id": "1JirS6t_EtHtlyqStlbJ-fDH8HSeOEuJe"
@@ -1552,8 +1552,8 @@
     {
       "file": "67.jpg",
       "type": "image",
-      "used": false,
-      "used_at": null,
+      "used": true,
+      "used_at": "2026-12-07T03:22:43",
       "added_at": "2026-10-20T03:33:40.204Z",
       "folder": "SETEMBRO",
       "drive_folder_id": "1JirS6t_EtHtlyqStlbJ-fDH8HSeOEuJe"
