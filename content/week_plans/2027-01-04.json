@@ -1,0 +1,85 @@
+{
+  "week_start": "2027-01-04",
+  "status": "pending_approval",
+  "generated_at": "2026-12-16T18:38:48",
+  "posts": [
+    {
+      "date": "2027-01-04",
+      "weekday": "segunda",
+      "slot": "story",
+      "items": [
+        {
+          "file": "92.jpg",
+          "type": "image",
+          "folder": "SETEMBRO",
+          "drive_folder_id": "1JirS6t_EtHtlyqStlbJ-fDH8HSeOEuJe"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "weekday": "quarta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "115.jpg",
+          "type": "image",
+          "folder": "SETEMBRO",
+          "drive_folder_id": "1JirS6t_EtHtlyqStlbJ-fDH8HSeOEuJe"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "weekday": "quinta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "130.jpg",
+          "type": "image",
+          "folder": "SETEMBRO",
+          "drive_folder_id": "1JirS6t_EtHtlyqStlbJ-fDH8HSeOEuJe"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "sexta",
+      "slot": "story",
+      "items": [
+        {
+          "file": "8.mp4",
+          "type": "video",
+          "folder": "SETEMBRO",
+          "drive_folder_id": "1JirS6t_EtHtlyqStlbJ-fDH8HSeOEuJe"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "sabado",
+      "slot": "story",
+      "items": [
+        {
+          "file": "118.jpg",
+          "type": "image",
+          "folder": "SETEMBRO",
+          "drive_folder_id": "1JirS6t_EtHtlyqStlbJ-fDH8HSeOEuJe"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "weekday": "domingo",
+      "slot": "story",
+      "items": [
+        {
+          "file": "4.mp4",
+          "type": "video",
+          "folder": "SETEMBRO",
+          "drive_folder_id": "1JirS6t_EtHtlyqStlbJ-fDH8HSeOEuJe"
+        }
+      ]
+    }
+  ]
+}
