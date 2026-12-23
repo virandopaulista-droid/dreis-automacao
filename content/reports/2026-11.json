@@ -1,0 +1,26 @@
+{
+  "month": "2026-11",
+  "source": "canva",
+  "updatedAt": "2026-12-23T18:10:00-03:00",
+  "sales": {
+    "revenue": 158258.77,
+    "orders": 2419,
+    "avgTicket": 65.42
+  },
+  "ads": {
+    "spend": 1182.9,
+    "purchases": 142,
+    "returnValue": 10534.66,
+    "linkClicks": 2456,
+    "reach": 66934,
+    "impressions": 225706,
+    "addToCart": 333
+  },
+  "summary": "Faturamento de R$ 158 mil no mês e 2.419 pedidos. Ticket médio de R$ 65,42. O tráfego pago trouxe 142 compras, com retorno de aproximadamente 8,9x sobre o investido.",
+  "highlights": [
+    "Vídeos criativos e interativos no estilo foodporn",
+    "Vídeos de memes para ganhar conexão e autenticidade no perfil",
+    "Mais pessoas levadas direto para o cardápio"
+  ],
+  "pdfUrl": "https://www.canva.com/d/EEl2wI4CRgORHVa"
+}
